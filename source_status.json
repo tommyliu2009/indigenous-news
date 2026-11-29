@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 05:23",
+ "updated": "2026-11-30 05:21",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "中央社-政治": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "中央社-社會": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "中央社-地方": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "中央社-國際": {
    "ok": true,
@@ -35,11 +35,11 @@
   },
   "中央社-生活": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "官方/中央社索引 (site:cip.gov.tw)": {
    "ok": true,
-   "note": "候選 37 則"
+   "note": "候選 19 則"
   },
   "官方/中央社索引 (site:moc.gov.tw)": {
    "ok": false,
@@ -47,19 +47,19 @@
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 16 則"
+   "note": "候選 5 則"
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 93 則"
+   "note": "候選 46 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -67,11 +67,11 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 7"
+   "note": "相關 6"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 klcg.gov.tw": {
    "ok": true,
@@ -83,7 +83,7 @@
   },
   "索引 hsinchu.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 miaoli.gov.tw": {
    "ok": true,
@@ -99,7 +99,7 @@
   },
   "索引 yunlin.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
@@ -107,11 +107,11 @@
   },
   "索引 cyhg.gov.tw": {
    "ok": true,
-   "note": "相關 3"
+   "note": "相關 2"
   },
   "索引 pthg.gov.tw": {
    "ok": true,
-   "note": "相關 6"
+   "note": "相關 5"
   },
   "索引 e-land.gov.tw": {
    "ok": true,
@@ -123,11 +123,11 @@
   },
   "索引 taitung.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 penghu.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 kinmen.gov.tw": {
    "ok": true,
@@ -151,11 +151,11 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "22 則"
+   "note": "7 則"
   },
   "_原文無法讀取的網站（未收錄）": {
-   "ok": false,
-   "note": "edu.cyhg.gov.tw 1則(SSLError); www.pthg.gov.tw 2則(SSLError)"
+   "ok": true,
+   "note": ""
   }
  }
 }
