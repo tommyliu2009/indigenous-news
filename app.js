@@ -15,7 +15,12 @@
     }
     return;
   }
-  var N = NEWS.slice().sort(function (a, b) {
+  var N = NEWS.slice().filter(function (n) {
+    if (n && n.sample) return false;
+    var title = (n && n.title) || '';
+    if (/【\s*(?:示例|範例|示範|sample|demo)\s*】/i.test(title)) return false;
+    return true;
+  }).sort(function (a, b) {
     return (b.date || '').localeCompare(a.date || '') || (b.id || '').localeCompare(a.id || '');
   });
   var state = { mode: 'home', cat: '', unit: '', q: '', shown: 3 };
@@ -31,7 +36,7 @@
       '<span class="unit">' + esc(n.unit) + '</span><time datetime="' + esc(n.date) + '">' + esc(n.date || '日期待確認') + '</time></div>';
   }
   function sourceLine(n) {
-    if (n.sample || !n.url) return '<p class="src muted">示例稿，沒有外部原文</p>';
+    if (!n.url) return '<p class="src muted">沒有外部原文</p>';
     return '<a class="src" href="' + esc(n.url) + '" target="_blank" rel="noopener noreferrer">原始連結</a>';
   }
   function card(n, cls) {

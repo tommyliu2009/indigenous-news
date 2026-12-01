@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """原住民全球新聞網：抓取官方／中央社新聞，依原住民族關鍵字篩選，寫入 news_db.json。
 抓到的稿件 summary_ok 為 false，不會上線；須寫好 50～200 字摘要後再用 apply_summaries.py。
-目前網站對外展示的是標示【示例】的版面稿，不是這支程式抓到的新聞。
+示例／範例／示範稿不得寫入上線資料；抓取結果若被判定為示例稿，重建時會剔除。
 用法: python3 fetch_news.py [天數，預設30]"""
 import sys, json, re, time, html, datetime as dt, urllib.parse, concurrent.futures as cf
 import sys as _s; _s.path.insert(0, '/workspace/shared-data'); import news_filter  # 共用過濾：重複比對用正規化標題
