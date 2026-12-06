@@ -2,7 +2,7 @@
 (function(){
 var XH=decodeURIComponent((location.hash||'').slice(1));
 var TABS=['補助資訊','標案資訊','產業報導'];
-var SK='https://www.subsidyking.tw/',TK='https://web4.subsidyking.tw/';
+var SK='https://www.subsidyking.tw/',TK='https://www.bidking.tw/';
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function wan(n){if(!n)return'';return n>=10000?(Math.round(n/1000)/10).toLocaleString()+' 萬元':n.toLocaleString()+' 元'}
 function A(u,t,c){return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener"'+(c?' class="'+c+'"':'')+'>'+t+'</a>':t}
