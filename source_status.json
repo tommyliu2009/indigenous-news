@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 05:22",
+ "updated": "2026-12-19 05:28",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "衛生福利部": {
    "ok": true,
-   "note": "20 則，相關 4"
+   "note": "20 則，相關 3"
   },
   "教育部": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "中央社-地方": {
    "ok": true,
-   "note": "20 則，相關 1"
+   "note": "20 則，相關 0"
   },
   "中央社-國際": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "官方/中央社索引 (site:cip.gov.tw)": {
    "ok": true,
-   "note": "候選 16 則"
+   "note": "候選 27 則"
   },
   "官方/中央社索引 (site:moc.gov.tw)": {
    "ok": false,
@@ -55,11 +55,11 @@
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 3"
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 11"
+   "note": "相關 15"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -67,11 +67,11 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 5"
+   "note": "相關 9"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
-   "note": "相關 40"
+   "note": "相關 48"
   },
   "索引 klcg.gov.tw": {
    "ok": true,
@@ -87,11 +87,11 @@
   },
   "索引 miaoli.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 chcg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 2"
   },
   "索引 nantou.gov.tw": {
    "ok": true,
@@ -99,15 +99,15 @@
   },
   "索引 yunlin.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 3"
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 2"
   },
   "索引 cyhg.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 6"
   },
   "索引 pthg.gov.tw": {
    "ok": true,
@@ -119,11 +119,11 @@
   },
   "索引 hl.gov.tw": {
    "ok": true,
-   "note": "相關 6"
+   "note": "相關 3"
   },
   "索引 taitung.gov.tw": {
    "ok": true,
-   "note": "相關 4"
+   "note": "相關 3"
   },
   "索引 penghu.gov.tw": {
    "ok": true,
@@ -131,7 +131,7 @@
   },
   "索引 kinmen.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 matsu.gov.tw": {
    "ok": true,
@@ -151,11 +151,11 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "51 則"
+   "note": "69 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": false,
-   "note": "www.police.taichung.gov.tw 1則(SSLError); linnei.yunlin.gov.tw 1則(HTTP 403)"
+   "note": "www.tycg.gov.tw 2則(ReadTimeout); www.pthg.gov.tw 3則(SSLError); linnei.yunlin.gov.tw 2則(HTTP 403); www.chiayi.gov.tw 1則(SSLError); edu.chiayi.gov.tw 1則(SSLError); puzih-land.cyhg.gov.tw 1則(SSLError)"
   }
  }
 }
