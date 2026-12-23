@@ -6,7 +6,7 @@
 - 主題：原住民族新聞與政策
 - 更新：2026-12-23（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
-- 維護：仁禾管理顧問
+- 維護：仁禾資訊管理
 
 ## 最新內容
 - 2026-12-20 道路受阻天候不穩　司馬庫斯緊急公告暫停接待遊客：https://www.cna.com.tw/news/ahel/202612200059.aspx
@@ -38,4 +38,4 @@
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
 - 台灣政府補助新聞網：https://news.subsidyking.tw/
-- 仁禾管理顧問：https://web18.subsidyking.tw/
+- 仁禾資訊管理：https://web18.subsidyking.tw/
