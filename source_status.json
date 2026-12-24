@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 05:28",
+ "updated": "2026-12-25 05:26",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "中央社-社會": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "中央社-地方": {
    "ok": true,
@@ -38,20 +38,20 @@
    "note": "20 則，相關 0"
   },
   "官方/中央社索引 (site:cip.gov.tw)": {
-   "ok": false,
-   "note": "候選 0 則"
+   "ok": true,
+   "note": "候選 23 則"
   },
   "官方/中央社索引 (site:moc.gov.tw)": {
    "ok": false,
    "note": "候選 0 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
-   "ok": false,
-   "note": "候選 0 則"
+   "ok": true,
+   "note": "候選 3 則"
   },
   "官方/中央社索引 (site:gov.tw)": {
-   "ok": false,
-   "note": "候選 0 則"
+   "ok": true,
+   "note": "候選 48 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -67,11 +67,11 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 4"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 3"
   },
   "索引 klcg.gov.tw": {
    "ok": true,
@@ -95,11 +95,11 @@
   },
   "索引 nantou.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 2"
   },
   "索引 yunlin.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 2"
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
@@ -111,7 +111,7 @@
   },
   "索引 pthg.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 e-land.gov.tw": {
    "ok": true,
@@ -119,15 +119,15 @@
   },
   "索引 hl.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 5"
   },
   "索引 taitung.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 7"
   },
   "索引 penghu.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 kinmen.gov.tw": {
    "ok": true,
